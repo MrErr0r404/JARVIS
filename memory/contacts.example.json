@@ -1,0 +1,5 @@
+{
+  "_how_to": "Example only. Real contacts go in contacts.json (same format). Number = country code + number, digits only (India: 91 then the 10-digit number).",
+  "mom": "910000000000",
+  "rahul": "910000000001"
+}
